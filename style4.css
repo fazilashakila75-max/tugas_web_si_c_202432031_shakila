@@ -1,0 +1,67 @@
+/* SHAKILA FAZILA ADHAR_202432031 */
+
+body {
+    background-color: #1a252f;
+    background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+    min-height: 100vh;
+}
+
+.card {
+    background-color: #495057 !important;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: #f8f9fa;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: #ccc !important;
+    font-size: 0.9rem;
+    padding: 4px 10px;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #f1c40f !important;
+}
+
+.nav-link.active {
+    color: #f1c40f !important;
+    font-weight: bold;
+}
+
+.input-group-text {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+}
+
+.form-control {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+}
+
+.form-control::placeholder {
+    color: #ccc;
+}
+
+.form-control:focus {
+    background-color: #7a8490;
+    color: white;
+    box-shadow: none;
+    border: 1px solid #f1c40f;
+}
+
+.btn-warning {
+    background-color: #f1c40f;
+    border: none;
+    color: #1a252f;
+}
+
+.btn-warning:hover {
+    background-color: #d4ac0d;
+    color: #1a252f;
+}

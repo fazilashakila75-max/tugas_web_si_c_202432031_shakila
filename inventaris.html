@@ -1,0 +1,125 @@
+<!-- SHAKILA FAZILA ADHAR_202432031 -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab ITPLN - Inventaris</title>
+    <link rel="stylesheet" href="style2.css">
+    <style>
+        /* SHAKILA FAZILA ADHAR_202432031 */
+
+        /* Override header untuk halaman Inventaris */
+        header {
+            background: #3498db;
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 0.3rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 14px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            transition: background 0.2s;
+        }
+
+        nav a.active {
+            background: #1a6fab;
+            color: white;
+        }
+
+        nav a:hover:not(.active) {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .section-title {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 3px;
+            font-size: 0.85rem;
+        }
+
+        .status-aktif {
+            color: #27ae60;
+        }
+
+        .status-maintenance {
+            color: #e67e22;
+        }
+
+        .styled-table thead th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .card-box {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+    </style>
+</head>
+<body>
+    <!-- SHAKILA FAZILA ADHAR_202432031 -->
+    <header>
+        <h1>Sistem Informasi Laboratorium</h1>
+        <nav>
+            <a href="inventaris.html" class="active">Inventaris</a>
+            <a href="stok.html">Stok Barang</a>
+            <a href="pendaftaran.html">Pendaftaran</a>
+            <a href="akun.html">Portal Akun</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card-box">
+            <p class="section-title">Daftar Perangkat PC - Lab Intelligent Computing</p>
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>ID Perangkat</th>
+                        <th>Spesifikasi Hardware</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PC-LAB-01</td>
+                        <td>RTX 3060, 16GB RAM</td>
+                        <td class="status-aktif">Aktif</td>
+                    </tr>
+                    <tr>
+                        <td>PC-LAB-02</td>
+                        <td>RTX 3060, 16GB RAM</td>
+                        <td class="status-maintenance">Maintenance</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
